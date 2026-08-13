@@ -6,26 +6,26 @@ export default function SideBar() {
     {
       icon: "mail-outline",
       title: "Email",
-      link: "mailto:richard@example.com",
-      value: "richard@example.com"
+      link: "mailto:ranashahidikram7@gmail.com",
+      value: "ranashahidikram7@gmail.com"
     },
     {
       icon: "phone-portrait-outline",
       title: "Phone",
       link: "tel:+12133522795",
-      value: "+1 (213) 352-2795"
+      value: "+92 (300) 9698905"
     },
     {
       icon: "calendar-outline",
       title: "Birthday",
       link: "#",
-      value: "June 23, 1982"
+      value: "May 01, 1984"
     },
     {
       icon: "location-outline",
       title: "Location",
       link: "#",
-      value: "Sacramento, California, USA"
+      value: "Dosehra Ground, Sahiwal, Pakistan"
     } 
   ];
   return (
@@ -39,7 +39,7 @@ export default function SideBar() {
         </figure>
 
         <div className="info-content">
-          <h1 className="name" title="Richard hanrick">Richard hanrick</h1>
+          <h1 className="name" title="Richard hanrick">Rana Shahid Ikram</h1>
 
           <p className="title">Web developer</p>
         </div>

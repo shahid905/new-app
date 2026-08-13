@@ -62,7 +62,7 @@ export default function About() {
     <article className="about  active" data-page="about">
 
         <header>
-          <h2 className="h2 article-title" style={{textAlign:'left'}}>About me</h2>
+          <h2 className="h2 article-title" style={{textAlign:'left'}}>My Profile</h2>
         </header>
 
         <section className="about-text">

@@ -25,6 +25,19 @@ export default function Nav() {
             <Link to="/contact" className="navbar-link" >Contact</Link>
           </li>
 
+
+          <li className="navbar-item">
+            <Link to="/mypage" className="navbar-link" >MyPage</Link>
+
+         
+          </li>
+              <li className="navbar-item">
+            <Link to="/products" className="navbar-link" >Products</Link>
+          </li>
+
+          <li className="navbar-item">
+            <Link to="/github" className="navbar-link" >GitHub</Link>
+          </li>
         </ul>
 
       </nav>

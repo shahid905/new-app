@@ -1,3 +1,4 @@
+import LoadingBar from "../../components/loadingbar/LoadingBar"
 import ResumeSection from "../../components/resume-section/ResumeSection"
 
 export default function Resume() {
@@ -37,19 +38,19 @@ export default function Resume() {
     }]
   }]
 
-  // const skills = [{
-  //   title: "Web design",
-  //   value: "80"
-  // },{
-  //   title: "Graphic design",
-  //   value: "70"},
-  //   {
-  //   title: "Branding",
-  //   value: "90"},
-  //   {
-  //   title: "WordPress",
-  //   value: "50"
-  // }]
+  const skills = [{
+    title: "Web design",
+    value: "80"
+  },{
+    title: "Graphic design",
+    value: "70"},
+    {
+    title: "Branding",
+    value: "90"},
+    {
+    title: "WordPress",
+    value: "50"
+  }]
 
   return (
     <article className="resume active" data-page="resume" style={{textAlign:"left"}}>
@@ -185,7 +186,13 @@ export default function Resume() {
 
         <ul className="skills-list content-card">
 
-          <li className="skills-item">
+        {
+          skills.map((item, index)=>{
+            return <LoadingBar key={index} title={item.title} value={item.value} />
+          })
+        }
+
+          {/* <li className="skills-item">
 
             <div className="title-wrapper">
               <h5 className="h5">Web design</h5>
@@ -235,7 +242,7 @@ export default function Resume() {
               <div className="skill-progress-fill" style={{ width: "50%" }}></div>
             </div>
 
-          </li>
+          </li> */}
 
         </ul>
 
