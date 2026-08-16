@@ -41,20 +41,20 @@ export default function About() {
 
  const testimonials = [{
     img: Ava1,
-    name: "Daniel lewis",
-    tdes: "Richard was hired to create a corporate identity. We were very pleased with the work done."
+    name: "Mr. Arman",
+    tdes: "Mr. Arman is AI Developer. We were very pleased with the work done."
   }, {
     img: Ava2,
-    name: "John Doe",
-    tdes: "John Doe provided excellent service and delivered beyond our expectations."
+    name: "Ayesha Tahir",
+    tdes: "Mrs. Ayesha Tahir provided excellent service and delivered beyond our expectations."
   }, {
     img: Ava3,
-    name: "Jane Smith",
-    tdes: "Jane Smith's expertise in UI/UX design significantly improved our user experience."
+    name: "Ayesha Noor",
+    tdes: "Mrs. Ayesha Noor's expertise in UI/UX design significantly improved our user experience."
   }, {
     img: Ava4,
-    name: "Bob Johnson",
-    tdes: "Bob Johnson's mobile app development skills helped us launch a successful product."
+    name: "Mr. Ahmad",
+    tdes: "Mr. Ahamd mobile app development skills helped us launch a successful product."
   }];
 
   const clientLogo = [Logo1,Logo2,Logo3,Logo4,Logo5,Logo6]
@@ -67,7 +67,7 @@ export default function About() {
 
         <section className="about-text">
           <p>
-            I'm Creative Director and UI/UX Designer from Sydney, Australia, working in web development and print media.
+            I'm Creative Director and Web Developer / Designer from Sahiwal, Pakistan working in web development and print media.
             I enjoy
             turning complex problems into simple, beautiful and intuitive designs.
           </p>

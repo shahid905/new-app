@@ -33,13 +33,13 @@ export default function SideBar() {
 
       <div className="sidebar-info">
 
-        <figure className="avatar-box">
-        <Logo logo={MyAvatar}/>
+        <figure className="avatar-box" style={{height:'80px'}}>
+        <Logo logo={MyAvatar} />
           {/* <img src="./assets/images/my-avatar.png" alt="Richard hanrick" width="80"/> */}
         </figure>
 
         <div className="info-content">
-          <h1 className="name" title="Richard hanrick">Rana Shahid Ikram</h1>
+          <h1 className="name" title="Rana Shahid">Rana Shahid Ikram</h1>
 
           <p className="title">Web developer</p>
         </div>

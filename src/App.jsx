@@ -4,7 +4,7 @@ import "./App.css"
 export default function App() {
   return (
     <div>
-<h1>My App</h1>
+<h1>Rana Shahid's Profile</h1>
 <Routing/>
 
     </div>

@@ -49,7 +49,7 @@ export default function Resume() {
     value: "90"},
     {
     title: "WordPress",
-    value: "50"
+    value: "80"
   }]
 
   return (

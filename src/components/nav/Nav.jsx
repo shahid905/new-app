@@ -26,7 +26,7 @@ export default function Nav() {
           </li>
 
 
-          <li className="navbar-item">
+          {/* <li className="navbar-item">
             <Link to="/mypage" className="navbar-link" >MyPage</Link>
 
          
@@ -37,7 +37,7 @@ export default function Nav() {
 
           <li className="navbar-item">
             <Link to="/github" className="navbar-link" >GitHub</Link>
-          </li>
+          </li> */}
         </ul>
 
       </nav>
